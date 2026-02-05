@@ -1,4 +1,4 @@
-import { createWebHistory, createRouter } from 'vue-router'
+import { createWebHashHistory, createRouter } from 'vue-router'
 import DashboardPage from '@/components/DashboardPage.vue'
 import MoivePage from '@/components/MoivePage.vue'
 import SeriePage from '@/components/SeriePage.vue'
@@ -23,7 +23,7 @@ const routes = [
 ]
 
 const router = createRouter({
-  history: createWebHistory(),
+  history: createWebHashHistory(),
   routes
 })
 const getcurrentuser = () => {
